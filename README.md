@@ -1,4 +1,4 @@
-# 저그 AI 봇 이전 버전 (Sc2monsterbotNewupgread)
+# 저그 AI 봇 이전 버전 (sc2-monster-bot-legacy)
 
 **한국어** | [English](README.en.md)
 
@@ -45,7 +45,7 @@ Python, burnysc2(스타크래프트 II 봇 라이브러리), PyTorch, Vertex AI(
 ## 폴더 안내
 
 ```text
-Sc2monsterbotNewupgread/
+sc2-monster-bot-legacy/
 ├── *.py                  봇 코드 (위 표 참고)
 ├── run.py                AI Arena 대회용 시작 파일
 ├── main_integrated.py    훈련용 시작 파일
