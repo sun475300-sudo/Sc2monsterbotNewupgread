@@ -36,7 +36,7 @@
 ```powershell
 # 환경 변수 설정
 $env:PYTHONUTF8 = 1
-$env:GEMINI_API_KEY = "AIzaSyC_CiEZ6CtVz9e1kAK0Ymbt1br4tGGMIIo"
+$env:GEMINI_API_KEY = "YOUR_GEMINI_API_KEY"
 
 # 훈련 시작 (모니터 자동 시작)
 python main_integrated.py
@@ -286,7 +286,7 @@ ERROR_PATTERNS = [
 
 **해결:**
 ```powershell
-$env:GEMINI_API_KEY = "AIzaSyC_CiEZ6CtVz9e1kAK0Ymbt1br4tGGMIIo"
+$env:GEMINI_API_KEY = "YOUR_GEMINI_API_KEY"
 ```
 
 ### 문제 2: 모니터가 에러를 감지하지 못함
