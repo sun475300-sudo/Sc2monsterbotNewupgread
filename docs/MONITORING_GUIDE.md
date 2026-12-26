@@ -170,7 +170,7 @@ custom_metrics = {
 - **전체 개요**: [monitoring/README.md](monitoring/README.md)
 - **체크리스트**: [monitoring/MONITORING_CHECKLIST.md](monitoring/MONITORING_CHECKLIST.md)
 - **코드 예제**: [monitoring/monitoring_examples.py](monitoring/monitoring_examples.py)
-- **주 설정**: [config.py](config.py)
+- **주 설정**: [config.py](../config.py)
 
 ---
 
