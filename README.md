@@ -1,3 +1,5 @@
+> **보관 예정인 이전 버전입니다.** 후속 봇은 [Swarm-control-in-sc2bot](https://github.com/sun475300-sudo/Swarm-control-in-sc2bot)에서 개발합니다. 이 저장소의 코드는 2026년 1월 상태로 남겨 둡니다.
+
 
 README.md
 
