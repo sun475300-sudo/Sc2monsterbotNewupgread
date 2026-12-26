@@ -1,4 +1,4 @@
-# Zerg AI Bot, earlier version (Sc2monsterbotNewupgread)
+# Zerg AI Bot, earlier version (sc2-monster-bot-legacy)
 
 [한국어](README.md) | **English**
 
@@ -45,7 +45,7 @@ To run a bot, use [Swarm-control-in-sc2bot](https://github.com/sun475300-sudo/Sw
 ## What is in each folder?
 
 ```text
-Sc2monsterbotNewupgread/
+sc2-monster-bot-legacy/
 ├── *.py                  bot code (see the table above)
 ├── run.py                start file for AI Arena matches
 ├── main_integrated.py    start file for training
