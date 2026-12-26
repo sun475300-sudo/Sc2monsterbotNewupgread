@@ -8,7 +8,7 @@
 ### 1?? 게임 승리시 자동 종료 (On Victory Auto-Exit)
 
 #### 위치
-- **File**: [wicked_zerg_bot_pro.py](wicked_zerg_bot_pro.py#L5525)
+- **File**: [wicked_zerg_bot_pro.py](../wicked_zerg_bot_pro.py#L5525)
 - **Method**: `async def on_end(self, game_result)` (라인 5525+)
 
 #### 동작 원리
@@ -45,7 +45,7 @@ if game_result == Result.Victory:
 | **Hydralisk Den** | HYDRALISK_DEN | ★★★★☆ | Hydralisk 생산 & 업그레이드 |
 
 #### 위치
-- **Main Detection**: [wicked_zerg_bot_pro.py](wicked_zerg_bot_pro.py#L3045-L3180)
+- **Main Detection**: [wicked_zerg_bot_pro.py](../wicked_zerg_bot_pro.py#L3045-L3180)
 - **Completion Status**: [production_manager.py](production_manager.py#L50-L65)
 
 #### 구현 상세

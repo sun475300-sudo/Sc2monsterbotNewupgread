@@ -259,12 +259,12 @@ cp backups/wicked_zerg_bot_pro_backup_*.py wicked_zerg_bot_pro.py
 ## Related Documentation
 
 ### Affected Systems
-- **PersonalityManager**: Now primary chat system (see [personality_manager.py:216](personality_manager.py#L216))
-- **on_step loop**: Section 10 now sole chat handler (see [wicked_zerg_bot_pro.py:2144](wicked_zerg_bot_pro.py#L2144))
+- **PersonalityManager**: Now primary chat system (see [personality_manager.py:216](../personality_manager.py#L216))
+- **on_step loop**: Section 10 now sole chat handler (see [wicked_zerg_bot_pro.py:2144](../wicked_zerg_bot_pro.py#L2144))
 
 ### Previous SSOT Fixes
 - Spawning Pool duplication: [SPAWNING_POOL_DEDUP_SUMMARY.md](SPAWNING_POOL_DEDUP_SUMMARY.md)
-- Tech building redundancy: [README.md - SSOT Architecture](README.md#ssot-architecture)
+- Tech building redundancy: [README.md - SSOT Architecture](README_2026-01.md#ssot-architecture)
 - Victory exit hang: [VICTORY_EXIT_FIX.md](VICTORY_EXIT_FIX.md)
 
 ### Architecture Documentation
