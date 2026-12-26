@@ -46,7 +46,7 @@ if game_result == Result.Victory:
 
 #### 위치
 - **Main Detection**: [wicked_zerg_bot_pro.py](../wicked_zerg_bot_pro.py#L3045-L3180)
-- **Completion Status**: [production_manager.py](production_manager.py#L50-L65)
+- **Completion Status**: [production_manager.py](../production_manager.py#L50-L65)
 
 #### 구현 상세
 
@@ -250,7 +250,7 @@ if %ERRORLEVEL% EQU 0 (
 
 ### 4?? Production Manager 통합
 
-#### 위치: [production_manager.py](production_manager.py#L50-L65)
+#### 위치: [production_manager.py](../production_manager.py#L50-L65)
 
 #### 초기화 구조
 ```python
